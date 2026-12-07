@@ -1,2 +1,1 @@
-# Professional portfolio — Workshop 5
-Four approved artifacts, updated bio, value proposition, audiences and source notes. Publish contents at repository root. Existing assets and interactive scripts are preserved.
+Final AIML-500 portfolio — five artifacts. Open index.html locally or publish all HTML files, styles.css and assets to GitHub Pages. Workshop 5 peer feedback is documented on the homepage and artifact pages.
